@@ -7,6 +7,11 @@
     "metering": "none",
     "build_map": false
   },
+  "guard": {
+    "allow_paths": [
+      "~/.cache/orca-tmp/claude-1000"
+    ]
+  },
   "platform": {
     "kind": "orca",
     "hosts": {
